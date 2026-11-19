@@ -5,13 +5,14 @@
     <style>
       @import "./src/style.css";
     </style>
-    <title>JSDev</title>
+    <title>Barcode Display</title>
   </head>
   <body>
-    <h1>Alright. You're set.</h1>
-      <h2 class="tintedBlackLeft">Now build something amazing!</h2>
-      <p>JS in FM is amazing</p>
-    <button type="button">Click Me!</button>
+    <div class="container">
+      <div class="barcode-wrapper">
+        <svg id="barcode"></svg>
+      </div>
+    </div>
 
     <script type="module">
       import "./src/index.js";
